@@ -297,15 +297,46 @@ regularization.
 
 ## Files in this repository
 
-- `part2_analysis.py` — standalone script with all Part 2 tasks
+- `train_model.ipynb` — standalone script with all Part 2 tasks
 - `cleaned_data.csv` — input, produced by Part 1
-- `plots/roc_curve_baseline.png` — ROC curve for the baseline (C=1.0)
-  classifier
 - `README.md` — this file
 
-## How to reproduce
+
+## How to Reproduce
+
+### 1. Clone the repository
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn
-python train_model.ipynb
+git clone https://github.com/Jayaprada6/Part2.git
+cd Part2
 ```
+
+### 2. Install the required packages
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn jupyter
+```
+
+### 3. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+or
+
+```bash
+jupyter lab
+```
+
+### 4. Open the notebook
+
+Open:
+
+```
+train_model.ipynb
+```
+
+### 5. Run all cells
+
+Run the notebook from the first cell to the last to train the models, evaluate them, and generate the output files.
